@@ -44,16 +44,6 @@ Clique na imagem abaixo para acessar o portfólio online:
 
 ---
 
-## 📝 Observações
-
-Os scripts JavaScript adicionam interatividade, como envio de mensagens e efeitos visuais.
-
-Os estilos CSS garantem um layout moderno e responsivo.
-
-Este projeto pode ser expandido com mais projetos, animações e integração com APIs.
-
----
-
 ## 🖋️ Autor
 
 Andrew Vinicius de Souza
