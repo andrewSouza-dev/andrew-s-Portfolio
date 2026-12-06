@@ -12,9 +12,8 @@ e falar mais sobre minhas habilidades como desenvolvedor.
 Clique na imagem abaixo para acessar o portfólio online:
 
 <a href="portfolioandrewsouza.netlify.app" target="_blank" rel="noopener noreferrer">
-  <img src="assets/img/menu.png" alt="Tela Inicial do Portfólio">
+  <img src="assets/img/capa.png" alt="Tela Inicial do Portfólio">
 </a>
-
 
 ---
 
