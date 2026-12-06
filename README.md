@@ -11,10 +11,11 @@ e falar mais sobre minhas habilidades como desenvolvedor.
 
 Clique na imagem abaixo para acessar o portfólio online:
 
-<a href="portfolioandrewsouza.netlify.app" target="_blank" rel="noopener noreferrer">
+<!-- markdownlint-disable MD033 -->
+<a href="https://portfolioandrewsouza.netlify.app" target="_blank" rel="noopener noreferrer">
   <img src="assets/img/capa.png" alt="Tela Inicial do Portfólio">
 </a>
-
+<!-- markdownlint-enable MD033 -->
 ---
 
 ## 🖥️ Tecnologias Utilizadas
